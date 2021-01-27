@@ -6,5 +6,5 @@
 * [VerifyEvent](https://github.com/vwalle/TryWiki/wiki/DEPS.VerifyEvent)
 
 **Device Adapter**
-* [VerifyRequestMessage](https://github.com/vwalle/TryWiki/wiki)
-* [VerifyRequestTypeNotReceived](https://github.com/vwalle/TryWiki/wiki)
+* [VerifyRequestMessage_NoPage](https://github.com/vwalle/TryWiki/wiki)
+* [VerifyRequestTypeNotReceived_NoPage](https://github.com/vwalle/TryWiki/wiki)
