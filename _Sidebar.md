@@ -1,0 +1,1 @@
+This happens when I add a new sidebar
