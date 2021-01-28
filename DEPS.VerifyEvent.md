@@ -128,10 +128,7 @@ The following events were NOT tested as of 01/26/2021:
 
 ## Happy path
 
-TBD
-```diff
-- Complete
-```
+Ran test case 1173465 and, while running, a KafkaTool was run in the background to capture the incoming kafka messages; during execution, 7 messages of SoftwareConfigManifestProcessingComplete were captured from Kafka; these 7 messages correspond to the 7 iterations in the test case.
 
 ## Parameter testing
 
