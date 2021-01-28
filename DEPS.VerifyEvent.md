@@ -103,6 +103,9 @@ The following events were tested (01/26/2021), parenthesis indicate the test cas
   - SoftwareConfigElementStateChanged (1172223 to 1172228)
 - Security
   - UserAutenthication (1187139, 1187077, 1187388, 1187404, 1187408)
+```diff
+-UserAuthentication has not been tested
+```
 
 ### Out of Scope
 
