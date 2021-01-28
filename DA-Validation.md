@@ -9,11 +9,11 @@ The following keywords have been validated
 | CCEO.VerifyEvent |
 | CCEO.VerifyEventNotReceived |
 | **DeviceAdapterSimulator** |
-| DAS.InitializeDevice** |
-| DAS.PublishEvent** |
-| DAS.SendMessage** |
-| DAS.SetDeviceAdapterResponse** |
-| DAS.VerifyRequestMessage |
+| DAS.InitializeDevice |
+| DAS.PublishEvent |
+| DAS.SendMessage |
+| DAS.SetDeviceAdapterResponse |
+| [DAS.VerifyRequestMessage](https://github.com/vwalle/TryWiki/wiki/DAS.VerifyRequestMessage) |
 | DAS.VerifyRequestTypeNotReceived |
 | DAS.VerifyResponseMessage |
 | **DeviceEventProcessorSimulator** |
