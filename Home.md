@@ -1,1 +1,1 @@
-Welcome to the TryWiki wiki!
+This wiki documents the validation efforts for device adapter; refer to status page for a quick glance at all the keywords and the validation state of each keyword
