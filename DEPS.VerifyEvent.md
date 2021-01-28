@@ -172,18 +172,15 @@ Result:
 Each test case update resulted in a failure indicating that the expected JSON file did not match actual JSON file.
 
 #### When jsonFilename does NOT exist
-```diff
-- This has not been done yet
-```
 
-A test case was created where the jsonFilename was not existing; the following test cases were executed:
+Test case 1171703 does not have the jsonFilename; the following variations of the test were executed:
 
-- EventyType and DeviceSerialId valid, a test case was run such that the EventType was triggered for the DeviceSerialId.
+- EventyType and DeviceSerialId valid, test case was run such that the EventType was triggered for the DeviceSerialId.
  Result: Test case passed.
-- Same test case as first bullet but EventType was modified to a valid EventType that would not be triggered by the actions in the device.
- Result: Test case failed as expected.
-- Same test case as first bulled but DeviceSerialId was modified to a value different to that of the device receiving the actions
- Result: Test case failed as expected.
+- EventType was modified to &quot;DeviceConnected&quot; and test case was re-run
+ Result: Test case failed as expected; a message indicated that Event with type 'DeviceConnected' was not found for the device.
+- DeviceSerialId was modified to &quot;11111111&quot; and test case was re-run
+ Result: Test case failed as expected; a message indicated that Event with type 'DeviceConnectionDenied' and device serial Id '11111111' not found
 
 # Conclusion
 
