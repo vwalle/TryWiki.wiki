@@ -1,6 +1,6 @@
 The following keywords have been validated
-|  Keyword  |  Author  |  Reviewer  |  Comments  |
-|-----------|----------|------------|------------|
+|  Keyword  |  Author  |  Date complete |Reviewer  | Date Reviewed |  Comments  | Products |
+|-----------|----------|------------|------------| --------- | --------| ---------|
 | **CCE** |
 | CCE.SendAprMessage |
 | CCE.VerifyAprMessage |
