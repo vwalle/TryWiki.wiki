@@ -5,6 +5,24 @@ _Enter a description of the keyword; what it is? What is the purpose?_
 
 The DEPS.VerifyEvent reads kafka messages and compares against an expected response
 ```
+# Definition
+```
+Enter a quick definition of the keyword and the manual steps to follow
+The DEPS.VerifyEvent keyword compares a preset JSON file against information received from kafka; the keyword mimics the following manual steps:
+
+| Manual steps | Auto Steps |
+| --- | --- |
+| Create the eventType | Send Event Type (via a different keyword) |
+| Capture eventType from Kafka | Keyword captures the event response for the deviceId |
+| Verify content of response against protobuff | Keyword compares the event response against a JSON file in the system |
+```
+
+# Revision
+```
+| Date | Author | Comments |
+| --- | --- |
+| 29Sep2021 | Victor Walle | Initial Version of Document |
+```
 # Inputs
 ```
 _Describe the inputs to the keyword_
@@ -184,6 +202,21 @@ A test case was created where the jsonFilename was not existing; the following t
  Result: Test case failed.
 - Same test case as first bulled but DeviceSerialId was modified to a value different to that of the device receiving the actions
  Result: Test case failed.
+```
+
+# Test cases run
+```
+Enter a list of test cases that were run during validation.
+The following list includes all the test cases that were run during validation; the list does not include ALL test cases that use the keyword, only those that were available at the time of validation 
+| EventType | ID |
+| --- | --- |
+| DeviceConnectionDenied | 1171703 |
+| SoftwareConfigElementStateChanged | 1172223 to 1172228 |
+| DeviceConnectionDenied | 1172253 |
+| DeviceDisconnected | 1172498 |
+| DeviceConnected | 1172501 |
+| SoftwareConfigManifestProcessingCompleted | 1173465, 1181875 |
+| UserAuthentication | 1187039, 1187077, 1187388, 1187404, 1187408 |
 ```
 # Conclusion
 ```
