@@ -17,7 +17,7 @@ The following keywords have been validated
 | DAS.VerifyRequestTypeNotReceived |
 | DAS.VerifyResponseMessage |
 | **DeviceEventProcessorSimulator** |
-|  [DEPS.VerifyEvent](https://github.com/vwalle/TryWiki/wiki/DEPS.VerifyEvent)  |  Victor Walle  |  Ali Vietry  |  Not all events are validated  |
+|  [DEPS.VerifyEvent](https://github.com/vwalle/TryWiki/wiki/DEPS.VerifyEvent)  |  Victor Walle  | |  | |  Not all events are validated  |
 | **DeviceHubSimulator** |
 | DHS.SendRequestMessage |
 | DHS.SetDeviceHubResponse |
