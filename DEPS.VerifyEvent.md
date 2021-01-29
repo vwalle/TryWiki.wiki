@@ -2,6 +2,22 @@
 
 The DEPS.VerifyEvent reads kafka messages and compares against an expected response
 
+# Definition
+
+The DEPS.VerifyEvent keyword performs the following manual steps:
+
+| Manual steps | Auto Steps |
+| --- | --- |
+| Create the eventType | Send Event Type (via a different keyword) |
+| Capture eventType from Kafka | Keyword captures the event response for the deviceId |
+| Verify content of response against protobuff | Keyword compares the event response against a JSON file in the system |
+
+# Revision
+
+| Date | Author | Comments |
+| --- | --- | ----- |
+| 29Sep2021 | Victor Walle | Initial Version of Document |
+
 # Inputs
 
 The inputs to DEPS.VerifyEvent are deviceSerialId (required), eventType (required), and jsonFilename (optional)
@@ -178,6 +194,18 @@ Test case 1171703 does not have the jsonFilename; the following variations of th
  Result: Test case failed as expected; a message indicated that Event with type 'DeviceConnected' was not found for the device.
 - DeviceSerialId was modified to &quot;11111111&quot; and test case was re-run
  Result: Test case failed as expected; a message indicated that Event with type 'DeviceConnectionDenied' and device serial Id '11111111' not found
+
+# Test cases run
+
+| EventType | ID(s) |
+| --- | --- |
+| DeviceConnectionDenied | 1171703 |
+| SoftwareConfigElementStateChanged | 1172223 to 1172228 |
+| DeviceConnectionDenied | 1172253 |
+| DeviceDisconnected | 1172498 |
+| DeviceConnected | 1172501 |
+| SoftwareConfigManifestProcessingCompleted | 1173465, 1181875 |
+| UserAuthentication | 1187039, 1187077, 1187388, 1187404, 1187408 |
 
 # Conclusion
 
