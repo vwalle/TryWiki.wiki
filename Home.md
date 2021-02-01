@@ -1,1 +1,3 @@
 This wiki documents the validation efforts for device adapter; refer to status page for a quick glance at all the keywords and the validation state of each keyword
+
+Hint: for individual validations, user can write the validation following the [Template for Test Case Validation](https://bd1.sharepoint.com/:w:/r/sites/Neodevteam/_layouts/15/Doc.aspx?sourcedoc=%7BFEE3B61B-8603-4C10-AD08-6E8E89828FA9%7D&file=Template%20for%20Test%20Case%20Validation.docx&action=default&mobileredirect=true) and later converting to wiki github using a [converter](https://word2md.com/)
