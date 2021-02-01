@@ -8,7 +8,7 @@ The DEPS.VerifyEvent keyword performs the following manual steps:
 
 | Manual steps | Auto Steps |
 | --- | --- |
-| Create the eventType | Send Event Type (via a different keyword) |
+| (Setup) Create the eventType | (Setup) Send Event Type (via a different keyword) |
 | Capture eventType from Kafka | Keyword captures the event response for the deviceId |
 | Verify content of response against protobuff | Keyword compares the event response against a JSON file in the system |
 
